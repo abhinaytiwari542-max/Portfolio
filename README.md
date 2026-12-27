@@ -1,4 +1,4 @@
-# Abhinay Tiwari, AI Product Manager Portfolio
+# Abhinay Tiwari, Product & Operations Portfolio
 
 Personal portfolio site. Static HTML, CSS and vanilla JS. No framework, no build step, no page builder.
 
@@ -10,7 +10,7 @@ Personal portfolio site. Static HTML, CSS and vanilla JS. No framework, no build
 |---|---|
 | Case studies | Five self-directed AI product case studies: Zomato retention, Rapido mobility, Physics Wallah learning coach, YouTube Creator AI OS, One-Tap Playlists |
 | Builds | Five shipped repos: Vriddhi, SecondoBrain, Leads Finder, Loan DSA Platform, Tracker |
-| Experience | Build AI, Renan, Aditya Birla Capital |
+| Experience | LineWise, Exaflair Technologies, Build AI, Renan, Aditya Birla Capital |
 | About | Education, certifications, toolkit, leadership |
 
 ## Features
